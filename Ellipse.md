@@ -9,29 +9,49 @@ Image2 = Ellipse 600,240,300,120 | StrokeWidth 10
 
 # Modifiers:
 ## `Canvas` *Default:* 600,600
+_Parameter:_  
+>Canvas **Width**, **Height**  
+
 Define shape region. Any pixel exceed this region is cutoff.  
   
 ```ini
 Image = Ellipse 50,50,20 | Canvas 80,80
 ```  
-  
-## `Color` *Default:* 0,0,0,1
-Fill shape color. Check out !(Color)[Color format]. 
+## `Move` *Default:* 0,0
+_Parameter:_  
+>Move **X**, **Y**  
 
-```ini
-Image = Ellipse 50,50,20 | Color 67492450
-```
+Change origin coordinate.
+
+## `Rotate` *Default:* 0
+_Parameter:_  
+>Rotate **Degree**  
+
+Rotate coordinate.
+ 
+## `Color` *Default:* 255,255,255
+_Parameter:_  
+>Color **ColorValue**  
+
+Fill shape color. Check out ![Color](Color format). 
 
 ## `StrokeWidth` *Default:* 0
+_Parameter:_  
+>StrokeWidth **Width**  
+
 Define stroke width.  
-  
-```ini
-Image = Ellipse 50,50,20 | StrokeWidth 20
-```
 
 ## `StrokeColor` *Default:* 0,0,0,0
-Define stroke color.  
-  
-```ini
-Image = Ellipse 50,50,20 | StrokeWidth 5 | StrokeColor 67492450
-```
+_Parameter:_  
+>StrokeColor **ColorValue**  
+
+Define stroke color. Check out ![Color](Color format). 
+
+## `StrokeAlign` *Default:* Center
+_Parameter:_  
+>StrokeAlign **AlignType**  
+
+Change Stroke alignment. Valid **AlignType** values:  
+- `Center`
+- `Outside`
+- `Inside`
