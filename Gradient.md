@@ -39,7 +39,7 @@ Alternative and more advanced way to define gradient direction by using 2 contro
 
 ## `SpreadType` *Default:* 1
 _Parameter:_  
->SpreadType `Type`
+>SpreadType **Type**
 
 Valid `Type` values:
 - `1` - Pad spread
