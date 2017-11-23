@@ -8,11 +8,11 @@ Image2 = Rectangle 10,10,600,200,20 | StrokeWidth 5 | StrokeColor FF5050
 ```
 
 # Modifiers:
-## `Canvas` *Default:* 600,600
+## `Canvas`
 _Parameter:_  
 >Canvas **Width**, **Height**  
 
-Define shape region. Any pixel exceed this region is cutoff.  
+Define shape region. Any pixel exceeds this region is cutoff.  
   
 ```ini
 Image = Ellipse 50,50,20 | Canvas 80,80
@@ -55,3 +55,8 @@ Change Stroke alignment. Valid **AlignType** values:
 - `Center`
 - `Outside`
 - `Inside`
+
+## `AntiAlias` *Default:* 1
+_Parameter:_ 
+>AntiAlias **IsAntiAlias**
+Set `IsAntiAlias` to 0 to turn off border smoothing.
