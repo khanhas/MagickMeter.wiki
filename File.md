@@ -17,7 +17,6 @@ If you have multiple monitors, add `@1`, `@2`, `@N` to specify which one you wan
 Image  = File C:\Pictures\turtle_think.png
 Image2 = File http://www.tuxpaint.org/stamps/stamps/animals/birds/duck.png
 Image3 = File Screenshot
-Image4 = File Image2
 ```
 
 # Modifers:
