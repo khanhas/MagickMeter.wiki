@@ -1,12 +1,23 @@
-# _Parameter:_ **String**
-  Add **String** to current 
+## _Parameters:_ 
+>  Text **String**
+  Add **String** to current canvas.
+
 ```ini
 Image = Text I am A String
 ```
 
 # Modifers:  
+## `Move` *Default:* 0,0
+*Parameters:*   
+> Move **OffsetX**, **OffsetY**  
+
+Change text position.  
+
 ## `Canvas` *Default:* 600,600  
-Define text region. Any pixel exceed this region is cutoff.  
+*Parameters:*   
+> Canvas **Width**, **Height**  
+
+Define text region. Any pixel exceeds this region is cutoff.  
 
 ```ini
 Image = Text Example String 1 | Canvas 800,400`  
@@ -14,7 +25,10 @@ Image2 = Text Example String 2 | Canvas #CurrentConfigWidth#,([HeaderHeight] * 2
 ```  
     
 ## `Align` *Default:* LeftTop
-Change text alignment to:
+*Parameter:*   
+> Align **Alignment**  
+
+Horizontal and vertical alignment of the string within the meter. Valid values are:
 - `LeftTop` (or `Left`),  
 - `LeftCenter`,  
 - `LeftBottom`,  
@@ -24,10 +38,11 @@ Change text alignment to:
 - `CenterTop` (or `Center`),  
 - `CenterCenter`,  
 - `CenterBottom`  
-of **canvas**.
-
 
 ## `Face` *Default:* Arial
+*Parameter:*   
+> Face **FontName/@FontFileName/FontPath**  
+
 Use a font for your string. It can be:
 - Installed font family name. 
 ```ini
@@ -50,8 +65,8 @@ Image = Text String 1 | Size 80
 Image2 = Text String 2 | Size (20*#Scale#) 
 ```
 
-## `Color` *Default:* 0,0,0,255
-Text color. Check out !(Color)[color formats].
+## `Color` *Default:* 255,255,255
+Text color. Check out Check out [Color formats](https://github.com/khanhas/MagickMeter/wiki#color-formats). 
   
 `Color 180,0,50`  
 `Color 65,255,30,(255 * #Time# / 60)`  
@@ -71,21 +86,7 @@ Choose font weight, only available for installed fonts. Valid values:
 - `950` - Extra Black (Ultra Black)  
   
 Eg: `Weight 600`
-
-## `Stretch` *Default:* 1
-Choose font stretch, only available for installed fonts. Valid values:
-- `1` - Normal Stretch
-- `2` - Ultra Condensed Stretch
-- `3` - Extra Condensed Stretch
-- `4` - Condensed Stretch
-- `5` - Semi Condensed Stretch
-- `6` - Semi Expanded Stretch
-- `7` - Expanded Stretch
-- `8` - Extra Expanded Stretch
-- `9` - Ultra Expanded Stretch  
-
-Eg: `Stretch 4`
-  
+ 
 ## `Style` *Default:* Normal
 Choose font style. Valid values:
 - `Normal`
@@ -93,6 +94,18 @@ Choose font style. Valid values:
 - `Olique`  
   
 Eg: `Style Italic`
+
+## `StrokeWidth` *Default:* 0
+_Parameter:_  
+>StrokeWidth **Width**  
+
+Define stroke width.  
+
+## `StrokeColor` *Default:* 0,0,0
+_Parameter:_  
+>StrokeColor **ColorValue**  
+
+Define stroke color. Check out [Color formats](https://github.com/khanhas/MagickMeter/wiki#color-formats). 
 
 ## `AntiAlias` *Default:* 1
 Set to `0` to turn off edge smoothing.
