@@ -1,6 +1,6 @@
 Composite images with many blend method. You can compose as many images as, as many times as you want in one sequence of Combine and still be able to add effects after that.  
 # _Parameters:_   
-> Combine *ParentImageName* | CombineMethod *ChildImageName* | CombineMethod *ChildImageName* | ...  
+> Combine **ParentImageName** | CombineMethod **ChildImageName** | CombineMethod ChildImageName | ...  
  
 **Note:**  
 Although it looks like Shape Combine, they does not work exactly the same. All modifiers and effects in *ParentImageName* and *ChildImageName* do not share and inherit, they are applied first and their final images are combined with chosen method.
