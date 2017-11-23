@@ -58,5 +58,6 @@ Change Stroke alignment. Valid **AlignType** values:
 
 ## `AntiAlias` *Default:* 1
 _Parameter:_ 
->AntiAlias **IsAntiAlias**
+>AntiAlias **IsAntiAlias**  
+
 Set `IsAntiAlias` to 0 to turn off border smoothing.
