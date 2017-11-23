@@ -77,7 +77,7 @@ This is shortcut function for a fast interpolative resize using mesh interpolati
 
 ## `Scale` 
 *Parameters:*
-> Scale **Width, **Height**
+> Scale **Width**, **Height**
 
 ## `Scale` 
 *Parameter:*
@@ -90,7 +90,7 @@ You can either specify in 2 parameters `Width` and `Height` or 1 parameter `Perc
 
 ## `Sample` 
 *Parameters:*
-> Sample **Width, **Height**  
+> Sample **Width**, **Height**  
 
 Resize image by using pixel sampling algorithm.  
 
@@ -102,7 +102,7 @@ Resize image in terms of its pixel size.
 
 ## `Crop` 
 *Parameters:*
-> Crop **X**, **Y**, **W**, **H**, **Origin**
+> Crop **X**, **Y**, **W**, **H**, Origin
 
 Crops out and uses a defined part of the image.  
 `Origin` is optional and can be set to one of the following:
@@ -119,6 +119,8 @@ Start at the Origin of 5 or "Center". Then move -50 pixels left (negative number
 ## `OilPaint` 
 *Parameters:*
 > OilPaint **Radius**, **Sigma**  
+
+Oilpaint image (image looks like oil painting).
 
 ## `Shade` 
 *Parameters:*
@@ -153,31 +155,31 @@ Image pixels are rotated by degrees.
 Filter image by replacing each pixel component with the median color in a circular neighborhood.  
 
 ## `Magnify` 
-*No parameter*
+*No parameter*  
 Magnify image by integral size.
 
 ## `Minify` 
-*No parameter*
+*No parameter*  
 Reduce image by integral size.
 
 ## `Equalize` 
-*No parameter*
+*No parameter* 
 Histogram equalization.
 
 ## `Enhance` 
-*No parameter* 
+*No parameter*  
 Minimize noise.
 
 ## `Despeckle` 
-*No parameter* 
+*No parameter*  
 Reduce speckle noise.
 
 ## `Transpose` 
-*No parameter* 
+*No parameter*  
 Creates a horizontal mirror image by reflecting the pixels around the central y-axis while rotating them by 90 degrees.
 
 ## `Transverse` 
-*No parameter* 
+*No parameter*  
 Creates a vertical mirror image by reflecting the pixels around the central x-axis while rotating them by 270 degrees.
 
 ## `Flip` 
