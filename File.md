@@ -1,4 +1,7 @@
-# _Parameter:_ **FileName**
+## _Parameters:_ 
+> File **FileName**  
+
+(**bold** = required)
 **FileName** can be: 
 ## 1. A local file path or an URL  
 List of supported formats:  
@@ -24,7 +27,7 @@ If your image file is a SVG, remember to set this setting to initially render ve
   
 `Image = File D:\image.png | Canvas 800,400` 
   
-`Image = File E:\picture.png | Canvas #CurrentConfigWidth#,(#CurrentConfigHeight# * 2)`
+`Image = File E:\qualityMeme.svg | Canvas #CurrentConfigWidth#,(#CurrentConfigHeight# * 2)`
  
 ## `AutoHide` *Default:* 1
 Only for `Screenshot` File type.  
