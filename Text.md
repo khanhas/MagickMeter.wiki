@@ -13,8 +13,8 @@ Image = Text Example String 1 | Canvas 800,400`
 Image2 = Text Example String 2 | Canvas #CurrentConfigWidth#,([HeaderHeight] * 2)
 ```  
     
-## `Anchor` *Default:* LeftTop
-  Unlike Rainmeter String meter, defining anchor of text changes both text *alignment* and *original position* to 
+## `Align` *Default:* LeftTop
+Change text alignment to:
 - `LeftTop` (or `Left`),  
 - `LeftCenter`,  
 - `LeftBottom`,  
@@ -25,23 +25,7 @@ Image2 = Text Example String 2 | Canvas #CurrentConfigWidth#,([HeaderHeight] * 2
 - `CenterCenter`,  
 - `CenterBottom`  
 of **canvas**.
-  
-Example:  
-```ini
-Image = D:\kannaWow.png | Canvas 400,400
-Image2 = Text One | Extend TextStyle   | Anchor Left
-Image3 = Text Two | Extend TextStyle   | Anchor LeftCenter
-Image4 = Text Three | Extend TextStyle | Anchor LeftBottom
-Image5 = Text Four | Extend TextStyle  | Anchor Center
-Image6 = Text Five | Extend TextStyle  | Anchor CenterCenter
-Image7 = Text Six | Extend TextStyle   | Anchor CenterBottom
-Image8 = Text Seven | Extend TextStyle | Anchor Right
-Image9 = Text Eight | Extend TextStyle | Anchor RightCenter
-Image10 = Text Nine | Extend TextStyle | Anchor RightBottom
-TextStyle = Canvas 400,400 | Size 32 | Face Segoe UI | Weight 700 | Color hsl(0,70,60)
-```
 
-![TextAnchorExample](https://i.imgur.com/wImG83Z.png)
 
 ## `Face` *Default:* Arial
 Use a font for your string. It can be:
