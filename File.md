@@ -9,10 +9,7 @@ List of supported formats:
 
 ## 2. `Screenshot`  
 If you have multiple monitors, add `@1`, `@2`, `@N` to specify which one you want to capture screenshot.
-    
-## 3. `Image`, `Image2`, `ImageN`  
-Clone a defined image. *N* has to be smaller than current Image index.
-    
+
 ```ini
 Image  = File C:\Pictures\turtle_think.png
 Image2 = File http://www.tuxpaint.org/stamps/stamps/animals/birds/duck.png
@@ -29,3 +26,11 @@ If your image file is a SVG, remember to set this setting to initially render ve
   
 `Image = File E:\picture.png | Canvas #CurrentConfigWidth#,(#CurrentConfigHeight# * 2)`
  
+## `AutoHide` *Default:* 1
+Only for `Screenshot` File type.  
+Auto hide skin when taking screenshot.  
+If you want to turn off this feature, place this modifier right after declaration, and set its value to 0. You can add Canvas modifier after that. Eg:
+
+```ini
+Image = File Screenshot@2 | AutoHide 0 | Canvas 860,540
+```
