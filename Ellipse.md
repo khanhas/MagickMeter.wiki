@@ -8,11 +8,11 @@ Image2 = Ellipse 600,240,300,120 | StrokeWidth 10
 ```
 
 # Modifiers:
-## `Canvas` *Default:* 600,600
+## `Canvas`
 _Parameter:_  
 >Canvas **Width**, **Height**  
 
-Define shape region. Any pixel exceed this region is cutoff.  
+Define shape region. Any pixel exceeds this region is cutoff.  
   
 ```ini
 Image = Ellipse 50,50,20 | Canvas 80,80
@@ -33,7 +33,7 @@ Rotate coordinate.
 _Parameter:_  
 >Color **ColorValue**  
 
-Fill shape color. Check out ![Color](Color format). 
+Fill shape color. Check out [Color formats](https://github.com/khanhas/MagickMeter/wiki#color-formats). 
 
 ## `StrokeWidth` *Default:* 0
 _Parameter:_  
@@ -41,11 +41,11 @@ _Parameter:_
 
 Define stroke width.  
 
-## `StrokeColor` *Default:* 0,0,0,0
+## `StrokeColor` *Default:* 0,0,0
 _Parameter:_  
 >StrokeColor **ColorValue**  
 
-Define stroke color. Check out ![Color](Color format). 
+Define stroke color. Check out [Color formats](https://github.com/khanhas/MagickMeter/wiki#color-formats). 
 
 ## `StrokeAlign` *Default:* Center
 _Parameter:_  
@@ -55,3 +55,8 @@ Change Stroke alignment. Valid **AlignType** values:
 - `Center`
 - `Outside`
 - `Inside`
+
+## `AntiAlias` *Default:* 1
+_Parameter:_ 
+>AntiAlias **IsAntiAlias**
+Set `IsAntiAlias` to 0 to turn off border smoothing.
