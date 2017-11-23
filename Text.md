@@ -1,5 +1,6 @@
 ## _Parameters:_ 
->  Text **String**
+>  Text **String**  
+
   Add **String** to current canvas.
 
 ```ini
