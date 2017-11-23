@@ -59,6 +59,9 @@ Image = Text Boy | Face F:\FontCollection\Elegant Lux Mager.otf | ...
 ```
 
 ## `Size` *Default:* 30
+*Parameter:*   
+> Size **Value**  
+
 Text size.  
   
 ```ini
@@ -66,12 +69,39 @@ Image = Text String 1 | Size 80
 Image2 = Text String 2 | Size (20*#Scale#) 
 ```
 
+## `LineSpacing`
+*Parameter:*   
+> LineSpacing **Value**  
+
+Text inter-line spacing.
+
+## `WordSpacing`
+*Parameter:*   
+> WordSpacing **Value**  
+
+Text inter-word spacing.
+
+## `TextKerning`
+*Parameter:*   
+> TextKerning **Value**    
+
+Text inter-character kerning.
+
 ## `Color` *Default:* 255,255,255
+*Parameter:*   
+> Color **ColorValue**  
+
 Text color. Check out Check out [Color formats](https://github.com/khanhas/MagickMeter/wiki#color-formats). 
   
 `Color 180,0,50`  
 `Color 65,255,30,(255 * #Time# / 60)`  
 `Color 5050ff`  
+
+## `BackgroundColor` *Default:* 0,0,0,0
+*Parameter:*   
+> BackgroundColor **ColorValue**  
+
+Text undercolor box. Check out [Color formats](https://github.com/khanhas/MagickMeter/wiki#color-formats). 
 
 ## `Weight` *Default:* 400
 Choose font weight, only available for installed fonts. Valid values:
@@ -107,6 +137,12 @@ _Parameter:_
 >StrokeColor **ColorValue**  
 
 Define stroke color. Check out [Color formats](https://github.com/khanhas/MagickMeter/wiki#color-formats). 
+
+## `Skew` *Default:* 0,0
+_Parameter:_  
+>Skew **SkewX**, **SkewY**  
+
+Skew to use in X or Y axis when annotating with text or drawing.
 
 ## `AntiAlias` *Default:* 1
 Set to `0` to turn off edge smoothing.
