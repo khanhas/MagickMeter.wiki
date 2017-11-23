@@ -43,7 +43,7 @@ Image3 = E:\Weed420Meme.jpg | AdaptiveBlur 0,20
 All [Effects](https://github.com/khanhas/MagickMeter/wiki/Effects) modifiers can be used in any image type.
 
 # Color formats:  
-Normal Rainmeter colors in hex format `RRGGBBAA` and decimal format `R,G,B` are compatible.  
+Normal Rainmeter colors in hex format `RRGGBBAA` and decimal format `R,G,B,A` are compatible.  
 HSL is also supported (no alpha value), use it with this format `hsl(HueDegree, Saturation, Lightness)`.  
 `HueDegree` can be set from 0 to 360. `Saturation` and `Lightness` goes from 0 to 100. Eg:  
 
