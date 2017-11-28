@@ -19,7 +19,7 @@ Image = Ellipse 50,50,20 | Canvas 80,80
 ```  
 ## `Offset` *Default:* 0,0
 _Parameter:_  
->Offset**X**, **Y**  
+>Offset **X**, **Y**  
 
 Change origin coordinate.
 
