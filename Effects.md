@@ -164,7 +164,7 @@ Shade image using distant light source.
 *Parameters:*
 > Modulate **Brightness**, Saturation, Hue
 
-Modulate percent hue, saturation, and brightness of an image.
+Modulate percent hue, saturation, and brightness of an image.  
 `100` is normal value. If you want to skip one of three parameters, set it to `100`.
 
 ```ini
@@ -212,7 +212,8 @@ Filter image by replacing each pixel component with the median color in a circul
 *Parameter:*
 > Negate **Grayscale**
 
-Negate colors in image. Set `Grayscale` to `1` to only negate grayscale values in image.
+Negate colors in image.  
+Set `Grayscale` to `1` to only negate grayscale values in image.
 
 ## `Magnify` 
 *No parameter*  
