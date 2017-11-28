@@ -60,3 +60,15 @@ HSL is also supported, use it with this format `hsl(HueDegree, Saturation, Light
 Image = Rectangle 0,0,300,400 | Color hsl(40,66,20) | StrokeColor hsl(60,33,11)
 Image2 = File D:\example.png | Shadow 100,20,20,30 ; hsl(320,45,87)
 ```
+
+#Bangs
+
+# !CommandMeasure MeasureName Update
+
+Reread and recreate all images.
+
+# !CommandMeasure MeasureName "Reload Image*N*"
+Reread and recreate only Image*N*
+
+# !CommandMeasure MeasureName "Reload Image,Image2,Image*N*"
+Reread and recreate Image, Image2 and Image*N*
