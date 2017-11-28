@@ -13,13 +13,16 @@ List of supported formats:
 ## 2. `Screenshot`  
 If you have multiple monitors, add `@1`, `@2`, `@N` to specify which one you want to capture screenshot.
 
+## 3. `Clipboard`
+Only clipboard containing image is valid.
+
 ```ini
 Image  = File C:\Pictures\turtle_think.png
 Image2 = File http://www.tuxpaint.org/stamps/stamps/animals/birds/duck.png
-Image3 = File Screenshot
+Image3 = File Screenshot 
+Image4 = File Screenshot@2 | RenderSize 100,100 | Blur 0,10
+Image5 = File Clipboard | Noise 1,5
 ```
-## 3. `Clipboard`
-Only clipboard containing image is valid.
 
 # Modifiers:
 ## `RenderSize` *Default:* 600,600
