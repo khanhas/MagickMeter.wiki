@@ -33,7 +33,7 @@ Rotate coordinate.
 _Parameter:_  
 >Color **ColorValue**  
 
-Fill shape color. Check out ![Color](Color format). 
+Fill shape color. Check out [Color formats](https://github.com/khanhas/MagickMeter/wiki#color-formats). 
 
 ## `StrokeWidth` *Default:* 0
 _Parameter:_  
@@ -45,7 +45,7 @@ Define stroke width.
 _Parameter:_  
 >StrokeColor **ColorValue**  
 
-Define stroke color. Check out ![Color](Color format). 
+Define stroke color. Check out [Color formats](https://github.com/khanhas/MagickMeter/wiki#color-formats). 
 
 ## `StrokeAlign` *Default:* Center
 _Parameter:_  
