@@ -71,34 +71,59 @@ Image2 = Ellipse 200,200,100 | Shadow 82,10,0,20,1 ; 505050
 
 ## `Resize` 
 *Parameters:*
-> Resize **Width**, **Height**
+> Resize **Width**, **Height**, Flag
 
 Resize image to specified size.
 
+`Flag` is optional. Valid `Flag` values:
+- `1` - Ignore Aspect Ratio
+- `2` - Fill Area.
+- `3` - Only Shrink Larger Images.
+- `4` - Only Enlarge Smaller Images.
+
 ## `AdaptiveResize` 
 *Parameters:*
-> AdaptiveResize **Width**, **Height**
+> AdaptiveResize **Width**, **Height**, Flag 
 
 This is shortcut function for a fast interpolative resize using mesh interpolation.  It works well for small resizes of less than +/- 50% of the original image size.  For larger resizing on images a full filtered and slower resize function should be used instead.
 
+`Flag` is optional. Valid `Flag` values:
+- `1` - Ignore Aspect Ratio
+- `2` - Fill Area.
+- `3` - Only Shrink Larger Images.
+- `4` - Only Enlarge Smaller Images.
+
 ## `Scale` 
 *Parameters:*
-> Scale **Width**, **Height**
+> Scale **Width**, **Height**, Flag
 
 ## `Scale` 
 *Parameter:*
 > Scale **Percent%**
 
 Resize image by using simple ratio algorithm.  
-You can either specify in 2 parameters `Width` and `Height` or 1 parameter `Percent` with percent sign.  
+You can either specify in 2 parameters `Width` and `Height` or 1 parameter `Percent` with percent sign.
+  
+`Flag` is optional. Valid `Flag` values:
+- `1` - Ignore Aspect Ratio
+- `2` - Fill Area.
+- `3` - Only Shrink Larger Images.
+- `4` - Only Enlarge Smaller Images.
+
 `Scale 1920,300`  
 `Scale 10% | Scale 1000%`  
 
 ## `Sample` 
 *Parameters:*
-> Sample **Width**, **Height**  
+> Sample **Width**, **Height**, Flag  
 
 Resize image by using pixel sampling algorithm.  
+
+`Flag` is optional. Valid `Flag` values:
+- `1` - Ignore Aspect Ratio
+- `2` - Fill Area.
+- `3` - Only Shrink Larger Images.
+- `4` - Only Enlarge Smaller Images.
 
 ## `Resample` 
 *Parameter:*
