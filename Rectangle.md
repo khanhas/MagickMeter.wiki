@@ -17,9 +17,9 @@ Define shape region. Any pixel exceeds this region is cutoff.
 ```ini
 Image = Ellipse 50,50,20 | Canvas 80,80
 ```  
-## `Move` *Default:* 0,0
+## `Offset` *Default:* 0,0
 _Parameter:_  
->Move **X**, **Y**  
+>Offset **X**, **Y**  
 
 Change origin coordinate.
 
