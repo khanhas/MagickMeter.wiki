@@ -6,8 +6,8 @@ Composite images with many blend method. You can compose as many images as, as m
 Although it looks like Shape Combine, they does not work exactly the same. All modifiers and effects in *ParentImageName* and *ChildImageName* do not share and inherit, they are applied first and their final images are combined with chosen method.
  
  ```ini
-Image = D:\homer.svg
-Image2 = D:\maiChan.jpg
+Image = File D:\homer.svg
+Image2 = File D:\maiChan.jpg
 Image3 = Combine Image2 | HardLight Image
 Image4 = Combine Image2 | Luminize Image | Move 600,0
 Image5 = Combine Image2 | Bumpmap Image | Move 1200,0
