@@ -25,7 +25,7 @@ Image5 = File Clipboard | Noise 1,5
 ```
 
 # Modifiers:
-## `RenderSize` *Default:* 600,600
+## `RenderSize`  
 Define initial image size. If your image file is a SVG, remember to set this setting to initially render vector at desired size, instead of using `Scale` or `Resize` effect.
   
 `Image = File D:\image.png | RenderSize 800,400` 
