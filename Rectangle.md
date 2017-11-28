@@ -15,7 +15,7 @@ _Parameter:_
 Define shape region. Any pixel exceeds this region is cutoff.  
   
 ```ini
-Image = Ellipse 50,50,20 | Canvas 80,80
+Image = Rectangle 10,10,600,200 | Canvas 80,80
 ```  
 ## `Offset` *Default:* 0,0
 _Parameter:_  
