@@ -3,7 +3,7 @@ Composite images with many blend method. You can compose as many images as, as m
 > Combine **ParentImageName** | CombineMethod **ChildImageName** | CombineMethod ChildImageName | ...  
  
 **Note:**  
-Although it looks like Shape Combine, they does not work exactly the same. All modifiers and effects in *ParentImageName* and *ChildImageName* do not share and inherit, they are applied first and their final images are combined with chosen method.
+Although it looks like Shape Combine, they does not work exactly the same. All modifiers and effects in *ParentImageName* and *ChildImageName* do not share or inherit, they are applied first and their final images are combined with chosen method.
  
  ```ini
 Image = File D:\homer.svg
