@@ -160,6 +160,29 @@ Oilpaint image (image looks like oil painting).
 Shade image using distant light source.  
 `ColorShading`: 0 or 1
 
+## `Modulate` *Default:* 100,100,100
+*Parameters:*
+> Modulate **Brightness**, Saturation, Hue
+
+Modulate percent hue, saturation, and brightness of an image.
+`100` is normal value. If you want to skip one of three parameters, set it to `100`.
+
+```ini
+Image = File Screenshot | Modulate 100,20,100
+```
+
+## `Shade` 
+*Parameters:*
+> Shade **Azimuth**, **Elevation**, ColorShading
+
+Shade image using distant light source. 
+ 
+## `Shear` 
+*Parameters:*
+> Shear **AngleX**, **AngleY**
+
+Create parallelogram by sliding image by X or Y axis.
+ 
 ## `Implode` 
 *Parameter:*
 > Implode **Factor** 
@@ -184,6 +207,12 @@ Image pixels are rotated by degrees.
 > MedianFilter **Radius**
 
 Filter image by replacing each pixel component with the median color in a circular neighborhood.  
+
+## `Negate` 
+*Parameter:*
+> Negate **Grayscale**
+
+Negate colors in image. Set `Grayscale` to `1` to only negate grayscale values in image.
 
 ## `Magnify` 
 *No parameter*  
