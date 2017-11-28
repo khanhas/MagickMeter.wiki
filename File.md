@@ -18,21 +18,22 @@ Image  = File C:\Pictures\turtle_think.png
 Image2 = File http://www.tuxpaint.org/stamps/stamps/animals/birds/duck.png
 Image3 = File Screenshot
 ```
+## 3. `Clipboard`
+Only clipboard containing image is valid.
 
-# Modifers:
-## `Canvas` *Default:* 600,600
-Define intial image size. You have to define this at beginning as first modifier or it will be ignored.  
-If your image file is a SVG, remember to set this setting to initially render vector at desired size, instead of using `Scale` or `Resize` effect.  
+# Modifiers:
+## `RenderSize` *Default:* 600,600
+Define initial image size. If your image file is a SVG, remember to set this setting to initially render vector at desired size, instead of using `Scale` or `Resize` effect.
   
-`Image = File D:\image.png | Canvas 800,400` 
+`Image = File D:\image.png | RenderSize 800,400` 
   
-`Image = File E:\qualityMeme.svg | Canvas #CurrentConfigWidth#,(#CurrentConfigHeight# * 2)`
+`Image = File E:\qualityMeme.svg | RenderSize #CurrentConfigWidth#,(#CurrentConfigHeight# * 2)`
  
 ## `AutoHide` *Default:* 1
 Only for `Screenshot` File type.  
 Auto hide skin when taking screenshot.  
-If you want to turn off this feature, place this modifier right after declaration, and set its value to 0. You can add Canvas modifier after that. Eg:
+If you want to turn off this feature, place this modifier right after declaration, and set its value to 0. Eg:
 
 ```ini
-Image = File Screenshot@2 | AutoHide 0 | Canvas 860,540
+Image = File Screenshot@2 | AutoHide 0 | RenderSize 860,540
 ```
