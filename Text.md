@@ -7,13 +7,7 @@
 Image = Text I am A String
 ```
 
-# Modifers:  
-## `Move` *Default:* 0,0
-*Parameters:*   
-> Move **OffsetX**, **OffsetY**  
-
-Change text position.  
-
+# Modifiers:  
 ## `Canvas` *Default:* 600,600  
 *Parameters:*   
 > Canvas **Width**, **Height**  
@@ -24,7 +18,13 @@ Define text region. Any pixel exceeds this region is cutoff.
 Image = Text Example String 1 | Canvas 800,400`  
 Image2 = Text Example String 2 | Canvas #CurrentConfigWidth#,([HeaderHeight] * 2)
 ```  
-    
+
+## `Offset` *Default:* 0,0
+*Parameters:*   
+> Offset **OffsetX**, **OffsetY**  
+
+Change text position.  
+  
 ## `Align` *Default:* LeftTop
 *Parameter:*   
 > Align **Alignment**  
@@ -49,7 +49,7 @@ Use a font for your string. It can be:
 ```ini
 Image = Text Me Me | Face Comic Sans Ms | ...
 ```
-- Font file in YourSkinFolder\\@Resources\Fonts folder. 
+- Font file in YourSkinFolder\\@Resources\\Fonts folder. 
 ```ini
 Image = Text Big | Face @Avantgarde.ttf | ...
 ```
