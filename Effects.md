@@ -60,9 +60,9 @@ Valid `Type` values:
 
 Simulate an image shadow.  
 `Alpha` specified opaque of shadow. Valid values: `0` (totally transparent) to `100` (totally visible).   
-`OffsetX`, `OffsetY` specified distance of shadow from image.
-`ShadowOnly` is optional parameter. You can set it to `1` to remove main object and leave only shadow.
-Default `ColorValue` is `0,0,0`. Check out [Color formats](https://github.com/khanhas/MagickMeter/wiki#color-formats).
+`OffsetX`, `OffsetY` specified distance of shadow from image.  
+`ShadowOnly` is optional parameter. You can set it to `1` to remove main object and leave only shadow.  
+Default `ColorValue` is `0,0,0`. Check out [Color formats](https://github.com/khanhas/MagickMeter/wiki#color-formats).  
 
 ```ini
 Image = D:\Example.jpg | Shadow 100,20,20,20
