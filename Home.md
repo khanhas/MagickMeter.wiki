@@ -53,8 +53,8 @@ If you're working on shape or text with rotation or stroke, use their `Offset` m
 
 # Color formats:  
 Normal Rainmeter colors in hex format `RRGGBBAA` and decimal format `R,G,B,A` are compatible.  
-HSL is also supported (no alpha value), use it with this format `hsl(HueDegree, Saturation, Lightness)`.  
-`HueDegree` can be set from 0 to 360. `Saturation` and `Lightness` goes from 0 to 100. Eg:  
+HSL is also supported, use it with this format `hsl(HueDegree, Saturation, Lightness, Aplha)`.  
+`HueDegree` can be set from 0 to 360. `Saturation`, `Lightness` and `Alpha` goes from 0 to 100. Eg:  
 
 ```ini
 Image = Rectangle 0,0,300,400 | Color hsl(40,66,20) | StrokeColor hsl(60,33,11)
