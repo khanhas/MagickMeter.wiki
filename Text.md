@@ -8,7 +8,7 @@ Image = Text I am A String
 ```
 
 # Modifiers:  
-## `Canvas` *Default:* 600,600  
+## `Canvas`  
 *Parameters:*   
 > Canvas **Width**, **Height**  
 
