@@ -1,7 +1,7 @@
 ## _Parameters:_ 
 > File **FileName**  
 
-(**bold** = required)
+(**bold** = required)  
 **FileName** can be: 
 ## 1. A local file path or an URL  
 List of supported formats:  
