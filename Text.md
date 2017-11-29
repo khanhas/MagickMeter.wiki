@@ -87,11 +87,21 @@ Text inter-word spacing.
 
 Text inter-character kerning.
 
+## `Case` *Default:* None
+*Parameter:*   
+> Case **CaseType**  
+
+Valid `CaseType` value:
+- `None`
+- `Upper`
+- `Lower`
+- `Proper` 
+
 ## `Color` *Default:* 255,255,255
 *Parameter:*   
 > Color **ColorValue**  
 
-Text color. Check out Check out [Color formats](https://github.com/khanhas/MagickMeter/wiki#color-formats). 
+Text color. Check out [Color formats](https://github.com/khanhas/MagickMeter/wiki#color-formats). 
   
 `Color 180,0,50`  
 `Color 65,255,30,(255 * #Time# / 60)`  
