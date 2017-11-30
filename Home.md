@@ -53,7 +53,7 @@ If you're working on shape or text with rotation or stroke, use their `Offset` m
 
 # Color formats:  
 Normal Rainmeter colors in hex format `RRGGBBAA` and decimal format `R,G,B,A` are compatible.  
-HSL is also supported, use it with this format `hsl(HueDegree, Saturation, Lightness, Aplha)`.  
+HSL is also supported, use it with this format `hsl(HueDegree, Saturation, Lightness, Alpha)`.  
 `HueDegree` can be set from 0 to 360. `Saturation`, `Lightness` and `Alpha` goes from 0 to 100. Eg:  
 
 ```ini
@@ -70,7 +70,7 @@ Reread and recreate all images.
 ## !CommandMeasure MeasureName "Reload ImageList"
 Reread and recreate only images in `ImageList`
 ```ini
-OnChangeAction = !CommandMeasure MM "Reload Image2,Image4,Imag8"
+OnChangeAction = !CommandMeasure MM "Reload Image2,Image4,Image8"
 ```
 ```ini
 IfTrueAction = !CommandMeasure MM2 "Reload Image3"
