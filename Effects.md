@@ -42,9 +42,10 @@ Motion blur image with specified blur factor
 
 ## `Noise` 
 *Parameters:*
-> Noise **Density**, **Type**
+> Noise **Type**, Density
 
-Add noise to image with specified noise type
+Add noise to image with specified noise type.  
+Default `Density` is `1.0`.  
 Valid `Type` values:
 - `1` - Uniform Noise
 - `2` - Gaussian Noise
