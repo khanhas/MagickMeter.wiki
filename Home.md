@@ -61,6 +61,14 @@ Image = Rectangle 0,0,300,400 | Color hsl(40,66,20) | StrokeColor hsl(60,33,11)
 Image2 = File D:\example.png | Shadow 100,20,20,30 ; hsl(320,45,87)
 ```
 
+# Internal variables:
+## {Image*N*:X}, {Image*N*:Y}, {Image*N*:W}, {Image*N*:H}
+   Returns position and size of Image*N*.
+   **Note:** Effect modifiers will **not** change position and size.
+ 
+## {Image*N*:ColorBG}, {Image*N*:Color1}, {Image*N*:Color2}, {Image*N*:Color3}, {Image*N*:ColorFG}
+   Returns most dominant color.
+  
 # Bangs
 
 ## !CommandMeasure MeasureName Update
