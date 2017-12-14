@@ -62,13 +62,20 @@ Image2 = File D:\example.png | Shadow 100,20,20,30 ; hsl(320,45,87)
 ```
 
 # Internal variables:
-## {Image*N*:X}, {Image*N*:Y}, {Image*N*:W}, {Image*N*:H}
+## {Image*N*:X}
+## {Image*N*:Y}
+## {Image*N*:W}
+## {Image*N*:H}
    Returns position and size of Image*N*.  
    **Note:** Effect modifiers will **not** change position and size.
  
-## {Image*N*:ColorBG}, {Image*N*:Color1}, {Image*N*:Color2}, {Image*N*:Color3}, {Image*N*:ColorFG}
+## {Image*N*:ColorBG}
+## {Image*N*:Color1}
+## {Image*N*:Color2}
+## {Image*N*:Color3}
+## {Image*N*:ColorFG}
    Returns generated color based on image of Image*N*.  
-   ColorBG is the darkest color, ColorFG is the lightest. Color1, Color2, Color3 are interesting colors that might are dominant colors or just different shades of ColorBG and ColorFG.
+   `ColorBG` is the darkest color, `ColorFG` is the lightest. `Color1`, `Color2`, `Color3` are interesting colors that might are dominant colors or just different shades of `ColorBG` and `ColorFG`.
   
 # Bangs
 
