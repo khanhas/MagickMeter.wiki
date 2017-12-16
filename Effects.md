@@ -148,6 +148,15 @@ Eg:
 `Crop -50,-30,100,60,5`  
 Start at the Origin of 5 or "Center". Then move -50 pixels left (negative number is left, positive number is right) and -30 pixels up (negative number is up, positive number is down). Then capture 100 pixels of width, and 60 pixels of height, and that is the new image. This will crop and use 100 X 60 pixels of the center of the image.
 
+## `Perspective` 
+*Parameters:*
+> Perspective **X1**, **Y1**, **X2**, **Y2**, **X3**, **Y3**, **X4**, **Y4**
+Perspective distortion requirew 4 final positions of control points.  
+Originally, 4 control points are 4 corners that are in order: Top Left - Top Right - Bottom Right - Bottom Left.  
+If you want to skip a parameter (the corner position will stay where it is), set it as `*`.
+
+`Image = Rectangle 100,100,300,300 | Perspective *,*,400,160,400,440,*,*`
+
 ## `OilPaint` 
 *Parameters:*
 > OilPaint **Radius**, **Sigma**  
