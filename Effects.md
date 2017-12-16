@@ -151,6 +151,7 @@ Start at the Origin of 5 or "Center". Then move -50 pixels left (negative number
 ## `Perspective` 
 *Parameters:*
 > Perspective **X1**, **Y1**, **X2**, **Y2**, **X3**, **Y3**, **X4**, **Y4**  
+
 Perspective distortion requirew 4 final positions of control points.  
 Originally, 4 control points are 4 corners that are in order: Top Left - Top Right - Bottom Right - Bottom Left.  
 If you want to skip a parameter (the corner position will stay where it is), set it as `*`.  
