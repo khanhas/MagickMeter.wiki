@@ -148,6 +148,23 @@ _Parameter:_
 
 Define stroke color. Check out [Color formats](https://github.com/khanhas/MagickMeter/wiki#color-formats). 
 
+## `ClipStringW` *Default:* 0
+_Parameter:_  
+>ClipStringW **Width**  
+
+Sets a maximum width for text. String that overflows this width are put in new line.
+
+## `ClipStringH` *Default:* 0
+_Parameter:_  
+>ClipStringH **Height**  
+
+Sets a maximum height for text. String that overflows this height are clipped and an ellipsis is added at the end.
+
+## `ClipStringH` *Default:* 0
+_Parameter:_  
+>ClipStringH **Height**  
+
+Sets a maximum height for text. String that overflows this height are clipped and an ellipsis is added at the end.
 ## `Skew` *Default:* 0,0
 _Parameter:_  
 >Skew **SkewX**, **SkewY**  
