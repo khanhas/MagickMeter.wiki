@@ -219,12 +219,36 @@ Image pixels are rotated by degrees.
 
 Filter image by replacing each pixel component with the median color in a circular neighborhood.  
 
+## `Colorize` 
+*Parameters:*
+> Colorize **Alpha**;**ColorValue** 
+
+Colorize image with pen color, using specified percent alpha.
+`Alpha` goes from 0 (not visible) to 100 (entire image is filled)
+Eg:
+`Image = File D:\albumCover.png | Colorize 50;FF0000`
+
+## `GrayScale` 
+*Parameter:*
+> GrayScale **PixelIntensityMethod**
+
+Converts the colors in the image to gray. Valid `PixelIntensityMethod` value:
+* `1` - Average
+* `2` - Brightness
+* `3` - Lightness
+* `4` - MS
+* `5` - Rec601 Luma
+* `6` - Rec601 Luminance
+* `7` - Rec709 Luma
+* `8` - Rec709 Luminance
+* `9` - RMS
+
 ## `Negate` 
 *Parameter:*
-> Negate **Grayscale**
+> Negate **OnlyGrayscale**
 
 Negate colors in image.  
-Set `Grayscale` to `1` to only negate grayscale values in image.
+Set `OnlyGrayscale` to `1` to only negate grayscale values in image.
 
 ## `Magnify` 
 *No parameter*  
