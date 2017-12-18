@@ -152,14 +152,26 @@ Define stroke color. Check out [Color formats](https://github.com/khanhas/Magick
 _Parameter:_  
 >ClipStringW **Width**  
 
-Sets a maximum width for text. String that overflows this width is put in new line.
+Sets a maximum width for text. String that overflows this width is put in new line.  
+Example:
+```ini
+Image  = Text The Triumph of Cleopatra is an oil painting by English artist William Etty. | Face Bahnschrift | Size 40
+Image2 = Text The Triumph of Cleopatra is an oil painting by English artist William Etty. | ClipStringW 500 | Face Bahnschrift | Size 40 | Offset 0,100
+```
+![ClipstringWDemo](https://i.imgur.com/okgUaV2.png)
 
 ## `ClipStringH` *Default:* 0
 _Parameter:_  
 >ClipStringH **Height**  
 
 Sets a maximum height for text. String that overflows this height is clipped and an ellipsis is added at the end.  
-**Note:** No matter how small `ClipStringH` value is, text always maintain at least 1 line.
+**Note:** No matter how small `ClipStringH` value is, text always maintain at least 1 line.  
+Example:
+```ini
+Image = Text The Triumph of Cleopatra is an oil painting by English artist William Etty. | ClipStringW 500 | Face Bahnschrift | Size 40
+Image2 = Text The Triumph of Cleopatra is an oil painting by English artist William Etty. | ClipStringW 500 | ClipStringH 150 | Face Bahnschrift | Size 40 | Offset 550,0
+```
+![ClipstringHDemo](https://i.imgur.com/lVs4ttA.png)
 
 ## `ClipStringLine` *Default:* 0
 _Parameter:_  
@@ -168,6 +180,14 @@ _Parameter:_
 Sets a maximum line for text.  
 This modifiers works the same as `ClipStringH`. It clips text quickly basing on number of lines, so you do not have to calculate total lines height for `ClipStringH`.  
 **Note:** If `ClipStringH` and `ClipStringLine` are both set, `ClipStringH` clips the text first then `ClipStringLine` are applied.  
+
+Example:
+```ini
+Image = Text The Triumph of Cleopatra is an oil painting by English artist William Etty. | ClipStringW 500 | Face Bahnschrift | Size 40
+Image2 = Text The Triumph of Cleopatra is an oil painting by English artist William Etty. | ClipStringW 500 | ClipStringLine 3 | Face Bahnschrift | Size 40 | Offset 550,0
+Image3 = Text The Triumph of Cleopatra is an oil painting by English artist William Etty. | ClipStringW 500 | ClipStringLine 2 | Face Bahnschrift | Size 40 | Offset 1100,0
+```
+![ClipstringLineDemo](https://i.imgur.com/HnyuJOr.png)
 
 ## `Skew` *Default:* 0,0
 _Parameter:_  
