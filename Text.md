@@ -158,7 +158,8 @@ Sets a maximum width for text. String that overflows this width are put in new l
 _Parameter:_  
 >ClipStringH **Height**  
 
-Sets a maximum height for text. String that overflows this height are clipped and an ellipsis is added at the end.
+Sets a maximum height for text. String that overflows this height are clipped and an ellipsis is added at the end.  
+**Note:** No matter how small `ClipStringH` value is, text always maintain at least 1 line.
 
 ## `ClipStringLine` *Default:* 0
 _Parameter:_  
@@ -166,7 +167,7 @@ _Parameter:_
 
 Sets a maximum line for text.  
 This modifiers works the same as `ClipStringH`. It clip text quickly basing on number of lines, so you do not have to calculate total lines height for `ClipStringH`.  
-**Note:** If both `ClipStringH` and `ClipStringLine` are both set, `ClipStringH` clips the text first then `ClipStringLine` are applied
+**Note:** If `ClipStringH` and `ClipStringLine` are both set, `ClipStringH` clips the text first then `ClipStringLine` are applied.  
 
 ## `Skew` *Default:* 0,0
 _Parameter:_  
