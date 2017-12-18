@@ -75,17 +75,39 @@ Image2 = Text String 2 | Size (20*#Scale#)
 
 Text inter-line spacing.
 
+Example:
+```ini
+Image = Text Entoloma#CRLF#Sinuatum | Face Bahnschrift | Size 40
+Image2 = Text Entoloma#CRLF#Sinuatum | LineSpacing 30 | Face Bahnschrift | Size 40 | Offset 400,0
+Image3 = Text Entoloma#CRLF#Sinuatum | LineSpacing -30 | Face Bahnschrift | Size 40 | Offset 800,0
+```
+![LinspacingDemo](https://i.imgur.com/wF8kHAV.png)
+
 ## `WordSpacing`
 *Parameter:*   
 > WordSpacing **Value**  
 
-Text inter-word spacing.
+Text inter-word spacing.  
+Example:
+```ini
+Image = Text The Sind sparrow is a passerine bird of the sparrow family Passeridae | Face Bahnschrift | Size 40
+Image2 = Text The Sind sparrow is a passerine bird of the sparrow family Passeridae | WordSpacing 20 | Face Bahnschrift | Size 40  | Offset 0,100
+Image3 = Text The Sind sparrow is a passerine bird of the sparrow family Passeridae | WordSpacing -20 | Face Bahnschrift | Size 40 | Offset 0,200
+```
+![WordspacingDemo](https://i.imgur.com/UtQZo1x.png)
 
 ## `TextKerning`
 *Parameter:*   
 > TextKerning **Value**    
 
-Text inter-character kerning.
+Text inter-character kerning.  
+Example:
+```ini
+Image  = Text Xeromphalina setulipes | Face Bahnschrift | Size 40
+Image2 = Text Xeromphalina setulipes | TextKerning 5 | Face Bahnschrift | Size 40  | Offset 0,100
+Image3 = Text Xeromphalina setulipes | TextKerning -5 | Face Bahnschrift | Size 40 | Offset 0,200
+```
+![TextKerningDemo](https://i.imgur.com/w02XBGx.png)
 
 ## `Case` *Default:* None
 *Parameter:*   
