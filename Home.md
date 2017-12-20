@@ -63,11 +63,18 @@ Image2 = File D:\example.png | Shadow 100,20,20,30 ; hsl(320,45,87)
 ```
 
 # Internal variables:
-## {Image*N*:X}
-## {Image*N*:Y}
-## {Image*N*:W}
-## {Image*N*:H}
-   Returns position and size of Image*N*.  
+*Format:*
+> {Image*N*:VariableName}  
+Range of *N* depends on where internal variable is used, it has to be equal or smaller than current image index.  
+Although internal variables of one image can be used on itself modifier, they're only available after all type's particular modifiers are applied first (raw image object). Then you can use them in general modifiers.  
+If you use them accidentally on 
+
+Valid `VariableName`:
+* `X`: Returns X position of raw image object's top left corner.
+* `Y`: Returns Y position of raw image object's top left corner.
+* `W`: Returns width of raw image object.
+* `H`: Returns height of raw image object.
+
    **Note:** Effect modifiers will **not** change position and size.
  
 ## {Image*N*:ColorBG}
