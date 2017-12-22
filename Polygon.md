@@ -1,13 +1,17 @@
 ## _Parameters:_ 
-> Polygon **X**, **Y**, **Side**, **RadiusX**, RadiusY, CornerRadius, AngleOffset   
+> Polygon **X**, **Y**, **Side**, **RadiusX**, RadiusY, CornerRadius, OffsetDegree   
 
 (**bold** = required)
 ```ini
-;Create a hexagon with 200px radius
-Image = Polygon 400,400,6,200 | Color hsl(300,30,50)
+;Create a hexagon with 150px radius
+Image = Polygon 400,400,6,150 | Color hsl(100,60,60)
 ;Create a 100px radius triangle with 20px corner radius
-Image2 = Polygon 200,200,3,100,100,20 | StrokeWidth 5 | StrokeColor FF5050
+Image2 = Polygon 100,400,3,100,100,20 | StrokeWidth 5 | StrokeColor FF5050
+;Create a 120px radius pentagon with 40px corner radius and offset 45 degrees
+Image3 = Polygon 700,400,5,120,120,40,45 | Color 60,60,200 | StrokeWidth 3 | StrokeColor 100,100,200
 ```
+
+![PolygonDemo](https://i.imgur.com/aFafNkq.png)
 
 # Modifiers:
 ## `Canvas`
