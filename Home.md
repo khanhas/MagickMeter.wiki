@@ -65,9 +65,12 @@ Image2 = File D:\example.png | Shadow 100,20,20,30 ; hsl(320,45,87)
 # Internal variables:
 *Format:*
 > {Image*N*:VariableName}  
+
 Range of *N* depends on where internal variable is used, it has to be equal or smaller than current image index.  
 Although internal variables of one image can be used on itself modifier, they're only available after all type's particular modifiers are applied first (raw image object). Then you can use them in general modifiers.  
-If you use them accidentally on 
+If you accidentally use them on type's modifiers, they will just return `0`.  
+  
+Effect modifiers will **not** change position, size and colors. But bounding box and colors of **Clone** and **Combine** always be recalculated after their definition, so you can take advantage of this to update internal variables value of effect added image.
 
 Valid `VariableName`:
 * `X`: Returns X position of raw image object's top left corner.
@@ -75,15 +78,14 @@ Valid `VariableName`:
 * `W`: Returns width of raw image object.
 * `H`: Returns height of raw image object.
 
-   **Note:** Effect modifiers will **not** change position and size.
  
-## {Image*N*:ColorBG}
-## {Image*N*:Color1}
-## {Image*N*:Color2}
-## {Image*N*:Color3}
-## {Image*N*:ColorFG}
-   Returns generated color based on image of Image*N*.  
-   `ColorBG` is the darkest color, `ColorFG` is the lightest. `Color1`, `Color2`, `Color3` are interesting colors that might are dominant colors or just different shades of `ColorBG` and `ColorFG`.
+* `ColorBG`: Darkest color
+* `Color1`: Interesting color 1
+* `Color2`: Interesting color 2
+* `Color3`: Interesting color 3
+* `ColorFG`: Lightest color
+
+**Notes**: `Color1`, `Color2`, `Color3` are interesting colors that might are image's dominant colors or just different shades of `ColorBG` and `ColorFG`.
   
 # Bangs
 
