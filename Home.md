@@ -3,6 +3,7 @@
 - [Text](https://github.com/khanhas/MagickMeter/wiki/Text)
 - [Rectangle](https://github.com/khanhas/MagickMeter/wiki/Rectangle)
 - [Ellipse](https://github.com/khanhas/MagickMeter/wiki/Ellipse)
+- [Polygon](https://github.com/khanhas/MagickMeter/wiki/Polygon)
 - [Path](https://github.com/khanhas/MagickMeter/wiki/Path)
 - [Clone](https://github.com/khanhas/MagickMeter/wiki/Clone)
 - [Gradient](https://github.com/khanhas/MagickMeter/wiki/Gradient)
