@@ -70,6 +70,21 @@ Image = D:\Example.jpg | Shadow 100,20,20,20
 Image2 = Ellipse 200,200,100 | Shadow 82,10,0,20,1 ; 505050
 ```
 
+## `InnerShadow` 
+*Parameters:*
+> InnerShadow **Alpha**, **Sigma**, **OffsetX**, **OffsetY**, ShadowOnly ; ColorValue
+
+Simulate an inner image shadow.  
+`Alpha` specified opaque of shadow. Valid values: `0` (totally transparent) to `100` (totally visible).   
+`OffsetX`, `OffsetY` specified distance of shadow from image.  
+`ShadowOnly` is optional parameter. You can set it to `1` to remove main object and leave only shadow.  
+Default `ColorValue` is `0,0,0`. Check out [Color formats](https://github.com/khanhas/MagickMeter/wiki#color-formats).  
+
+```ini
+Image = D:\Example.jpg | InnerShadow 75,10,5,5
+Image2 = Rectangle 100,100,300,300,20 | InnerShadow 60,20,10,20 ; 00FF00
+```
+
 ## `Resize` 
 *Parameters:*
 > Resize **Width**, **Height**, Flag
