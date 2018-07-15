@@ -48,13 +48,15 @@ _Parameter:_
 
 Change origin coordinate.
 
-## `Rotate` *Default:* 0
+## `Rotate`
+_Default:_ 0  
 _Parameter:_  
 >Rotate **Degree**  
 
 Rotate coordinate.
  
-## `StrokeAlign` *Default:* Center
+## `StrokeAlign`
+_Default:_ Center  
 _Parameter:_  
 >StrokeAlign **AlignType**  
 
@@ -63,13 +65,15 @@ Change Stroke alignment. Valid **AlignType** values:
 - `Outside`
 - `Inside`
 
-## `StrokeColor` *Default:* 0,0,0
+## `StrokeColor`
+_Default:_ 0,0,0  
 _Parameter:_  
 >StrokeColor **ColorValue**  
 
 Define stroke color. Check out [Color formats](https://github.com/khanhas/MagickMeter/wiki#color-formats). 
 
-## `StrokeWidth` *Default:* 0
+## `StrokeWidth`
+_Default:_ 0  
 _Parameter:_  
 >StrokeWidth **Width**  
 
