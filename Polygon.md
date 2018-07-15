@@ -14,6 +14,23 @@ Image3 = Polygon 700,400,5,120,120,40,45 | Color 60,60,200 | StrokeWidth 3 | Str
 ![PolygonDemo](https://i.imgur.com/aFafNkq.png)
 
 # Modifiers:
+
+- [`AntiAlias`](https://github.com/khanhas/MagickMeter/wiki/Polygon/#antialias)
+- [`Canvas`](https://github.com/khanhas/MagickMeter/wiki/Polygon/#canvas)
+- [`Color`](https://github.com/khanhas/MagickMeter/wiki/Polygon/#color)
+- [`Offset`](https://github.com/khanhas/MagickMeter/wiki/Polygon/#offset)
+- [`Rotate`](https://github.com/khanhas/MagickMeter/wiki/Polygon/#rotate)
+- [`StrokeAlign`](https://github.com/khanhas/MagickMeter/wiki/Polygon/#strokealign)
+- [`StrokeColor`](https://github.com/khanhas/MagickMeter/wiki/Polygon/#strokecolor)
+- [`StrokeWidth`](https://github.com/khanhas/MagickMeter/wiki/Polygon/#strokewidth)
+
+## `AntiAlias`
+_Default:_ 1
+_Parameter:_ 
+>AntiAlias **IsAntiAlias**  
+
+Set `IsAntiAlias` to 0 to turn off border smoothing.
+
 ## `Canvas`
 _Parameter:_  
 >Canvas **Width**, **Height**  
@@ -23,37 +40,30 @@ Define shape region. Any pixel exceeds this region is cutoff.
 ```ini
 Image = Rectangle 10,10,600,200 | Canvas 80,80
 ```  
-## `Offset` *Default:* 0,0
-_Parameter:_  
->Offset **X**, **Y**  
 
-Change origin coordinate.
-
-## `Rotate` *Default:* 0
-_Parameter:_  
->Rotate **Degree**  
-
-Rotate coordinate.
- 
-## `Color` *Default:* 255,255,255
+## `Color`
+_Default:_ 255,255,255
 _Parameter:_  
 >Color **ColorValue**  
 
 Fill shape color. Check out [Color formats](https://github.com/khanhas/MagickMeter/wiki#color-formats). 
 
-## `StrokeWidth` *Default:* 0
+## `Offset`
+_Default:_ 0,0
 _Parameter:_  
->StrokeWidth **Width**  
+>Offset **X**, **Y**  
 
-Define stroke width.  
+Change origin coordinate.
 
-## `StrokeColor` *Default:* 0,0,0,0
+## `Rotate`
+_Default:_ 0
 _Parameter:_  
->StrokeColor **ColorValue**  
+>Rotate **Degree**  
 
-Define stroke color. Check out [Color formats](https://github.com/khanhas/MagickMeter/wiki#color-formats). 
-
-## `StrokeAlign` *Default:* Center
+Rotate coordinate.
+ 
+## `StrokeAlign`
+_Default:_ Center
 _Parameter:_  
 >StrokeAlign **AlignType**  
 
@@ -62,8 +72,16 @@ Change Stroke alignment. Valid **AlignType** values:
 - `Outside`
 - `Inside`
 
-## `AntiAlias` *Default:* 1
-_Parameter:_ 
->AntiAlias **IsAntiAlias**  
+## `StrokeColor`
+_Default:_ 0,0,0,0
+_Parameter:_  
+>StrokeColor **ColorValue**  
 
-Set `IsAntiAlias` to 0 to turn off border smoothing.
+Define stroke color. Check out [Color formats](https://github.com/khanhas/MagickMeter/wiki#color-formats). 
+
+## `StrokeWidth`
+_Default:_ 0
+_Parameter:_  
+>StrokeWidth **Width**  
+
+Define stroke width.  
