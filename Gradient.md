@@ -14,7 +14,7 @@ Valid `Type` value:
 - [`GradientVector`](https://github.com/khanhas/MagickMeter/wiki/Gradient/#GradientVector)
 - [`SpreadType`](https://github.com/khanhas/MagickMeter/wiki/Gradient/#SpreadType)
 
-## ColorList 
+## `ColorList`  
 _Parameter:_  
 >ColorList **OptionName**  
 
