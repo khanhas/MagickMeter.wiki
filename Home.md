@@ -1,13 +1,3 @@
-# Image Types:
-- [File](https://github.com/khanhas/MagickMeter/wiki/File)
-- [Text](https://github.com/khanhas/MagickMeter/wiki/Text)
-- [Rectangle](https://github.com/khanhas/MagickMeter/wiki/Rectangle)
-- [Ellipse](https://github.com/khanhas/MagickMeter/wiki/Ellipse)
-- [Polygon](https://github.com/khanhas/MagickMeter/wiki/Polygon)
-- [Path](https://github.com/khanhas/MagickMeter/wiki/Path)
-- [Clone](https://github.com/khanhas/MagickMeter/wiki/Clone)
-- [Gradient](https://github.com/khanhas/MagickMeter/wiki/Gradient)
-
 # Basic usage:
 MagickMeter can't display Image by itself, so it needs a Image meter that has MagickMeter plugin measure as `MeasureName`.  
 
@@ -41,12 +31,32 @@ Image2 = Text EXAMPLE FOR#CRLF#GitHub | Size 120 | Shadow 80,10,20,0 ; FF5050
 Image3 = File E:\Weed420Meme.jpg | AdaptiveBlur 0,20
 ```
 
+# Measure options:
+## `Image`, `Image2`, ..., `ImageN`
+_Parameter:_
+> **ImageType** **TypeParameter** | Modifier ModifierParmeter | Effect EffectParameter
+
+### Valid image types:
+- [Clone](https://github.com/khanhas/MagickMeter/wiki/Clone)
+- [Ellipse](https://github.com/khanhas/MagickMeter/wiki/Ellipse)
+- [File](https://github.com/khanhas/MagickMeter/wiki/File)
+- [Gradient](https://github.com/khanhas/MagickMeter/wiki/Gradient)
+- [Path](https://github.com/khanhas/MagickMeter/wiki/Path)
+- [Polygon](https://github.com/khanhas/MagickMeter/wiki/Polygon)
+- [Rectangle](https://github.com/khanhas/MagickMeter/wiki/Rectangle)
+- [Text](https://github.com/khanhas/MagickMeter/wiki/Text)
+
+## `OnFinishAction`
+Specify a bang or chain of bangs to be executed after rendering process is finished. Any sort of Rainmeter variables's  value used in this option is re-read at the moment it is executed, so you do not need to set `DynamicVariables = 1` for MagickMeter plugin measure.  
+**Note:** Do not use `!Refresh` current config or it will cause infinite refreshing loop and kill your machine CPU.
+
 # General modifiers:  
 **Particular modifiers of each type are applied first, then general modifiers are applied later, no matter where they stand in modifiers list.**
 
-All [Effects](https://github.com/khanhas/MagickMeter/wiki/Effects) modifiers can be used in any image type.
+## All [Effects](https://github.com/khanhas/MagickMeter/wiki/Effects) modifiers can be used in any image type.
 
-## `Move` *Default:* 0,0
+## `Move`
+_Default:_ 0,0  
 _Parameters:_
 > Move **OffsetX**,**OffsetY**
 
