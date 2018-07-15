@@ -9,16 +9,17 @@ Image2 = Ellipse 600,240,300,120 | StrokeWidth 10
 
 # Modifiers:
 
-- [`AntiAlias`](https://github.com/khanhas/MagickMeter/wiki/Ellipse#AntiAlias)
-- [`Canvas`](https://github.com/khanhas/MagickMeter/wiki/Ellipse#Canvas)
-- [`Color`](https://github.com/khanhas/MagickMeter/wiki/Ellipse#Color)
-- [`Offset`](https://github.com/khanhas/MagickMeter/wiki/Ellipse#Offset)
-- [`Rotate`](https://github.com/khanhas/MagickMeter/wiki/Ellipse#Rotate)
-- [`StrokeAlign`](https://github.com/khanhas/MagickMeter/wiki/Ellipse#StrokeAlign)
-- [`StrokeColor`](https://github.com/khanhas/MagickMeter/wiki/Ellipse#StrokeColor)
-- [`StrokeWidth`](https://github.com/khanhas/MagickMeter/wiki/Ellipse#StrokeWidth)
+- [`AntiAlias`](https://github.com/khanhas/MagickMeter/wiki/Ellipse#antialias)
+- [`Canvas`](https://github.com/khanhas/MagickMeter/wiki/Ellipse#canvas)
+- [`Color`](https://github.com/khanhas/MagickMeter/wiki/Ellipse#color)
+- [`Offset`](https://github.com/khanhas/MagickMeter/wiki/Ellipse#offset)
+- [`Rotate`](https://github.com/khanhas/MagickMeter/wiki/Ellipse#rotate)
+- [`StrokeAlign`](https://github.com/khanhas/MagickMeter/wiki/Ellipse#strokealign)
+- [`StrokeColor`](https://github.com/khanhas/MagickMeter/wiki/Ellipse#strokecolor)
+- [`StrokeWidth`](https://github.com/khanhas/MagickMeter/wiki/Ellipse#strokewidth)
 
-## `AntiAlias` *Default:* 1
+## `AntiAlias`
+_Default:_ 1
 _Parameter:_ 
 >AntiAlias **IsAntiAlias**  
 
@@ -33,13 +34,15 @@ Define shape region. Any pixel exceeds this region is cutoff.
 ```ini
 Image = Ellipse 50,50,20 | Canvas 80,80
 ```  
-## `Color` *Default:* 255,255,255
+## `Color`
+_Default:_ 255,255,255  
 _Parameter:_  
 >Color **ColorValue**  
 
 Fill shape color. Check out [Color formats](https://github.com/khanhas/MagickMeter/wiki#color-formats). 
 
-## `Offset` *Default:* 0,0
+## `Offset`
+_Default:_ 0,0  
 _Parameter:_  
 >Offset **X**, **Y**  
 
