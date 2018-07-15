@@ -7,12 +7,12 @@ Valid `Type` value:
 
 # Modifiers:
 
-- [`ColorList`](https://github.com/khanhas/MagickMeter/wiki/Gradient/#ColorList)
-- [`Canvas`](https://github.com/khanhas/MagickMeter/wiki/Gradient/#Canvas)
-- [`GradientAngle`](https://github.com/khanhas/MagickMeter/wiki/Gradient/#GradientAngle)
-- [`GradientRadii`](https://github.com/khanhas/MagickMeter/wiki/Gradient/#GradientRadii)
-- [`GradientVector`](https://github.com/khanhas/MagickMeter/wiki/Gradient/#GradientVector)
-- [`SpreadType`](https://github.com/khanhas/MagickMeter/wiki/Gradient/#SpreadType)
+- [`ColorList`](https://github.com/khanhas/MagickMeter/wiki/Gradient/#colorlist)
+- [`Canvas`](https://github.com/khanhas/MagickMeter/wiki/Gradient/#canvas)
+- [`GradientAngle`](https://github.com/khanhas/MagickMeter/wiki/Gradient/#gradientangle)
+- [`GradientRadii`](https://github.com/khanhas/MagickMeter/wiki/Gradient/#gradientradii)
+- [`GradientVector`](https://github.com/khanhas/MagickMeter/wiki/Gradient/#gradientvector)
+- [`SpreadType`](https://github.com/khanhas/MagickMeter/wiki/Gradient/#spreadtype)
 
 ## `ColorList`  
 _Parameter:_  
@@ -24,7 +24,8 @@ Image = Gradient Linear | ColorList CustomGradient
 CustomGradient = 255,0,0 ; 0 | 0,255,0 ; 0.5 | 0,0,255 ; 1
 ```
 
-## `Canvas` *Default:* 600,600
+## `Canvas`
+_Default:_ 600,600  
 _Parameter:_  
 >Canvas **Width**, **Height**  
 
@@ -45,7 +46,8 @@ _Parameter:_
 
 Alternative and more advanced way to define gradient direction by using 2 control points. `GradientAngle` overrides this modifier if it is defined.
 
-## `SpreadType` *Default:* 1
+## `SpreadType`
+_Default:_ 1  
 _Parameter:_  
 >SpreadType **Type**
 
