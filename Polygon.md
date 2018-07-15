@@ -15,14 +15,14 @@ Image3 = Polygon 700,400,5,120,120,40,45 | Color 60,60,200 | StrokeWidth 3 | Str
 
 # Modifiers:
 
-- [`AntiAlias`](https://github.com/khanhas/MagickMeter/wiki/Polygon/#antialias)
-- [`Canvas`](https://github.com/khanhas/MagickMeter/wiki/Polygon/#canvas)
-- [`Color`](https://github.com/khanhas/MagickMeter/wiki/Polygon/#color)
-- [`Offset`](https://github.com/khanhas/MagickMeter/wiki/Polygon/#offset)
-- [`Rotate`](https://github.com/khanhas/MagickMeter/wiki/Polygon/#rotate)
-- [`StrokeAlign`](https://github.com/khanhas/MagickMeter/wiki/Polygon/#strokealign)
-- [`StrokeColor`](https://github.com/khanhas/MagickMeter/wiki/Polygon/#strokecolor)
-- [`StrokeWidth`](https://github.com/khanhas/MagickMeter/wiki/Polygon/#strokewidth)
+- [`AntiAlias`](https://github.com/khanhas/MagickMeter/wiki/Polygon#antialias)
+- [`Canvas`](https://github.com/khanhas/MagickMeter/wiki/Polygon#canvas)
+- [`Color`](https://github.com/khanhas/MagickMeter/wiki/Polygon#color)
+- [`Offset`](https://github.com/khanhas/MagickMeter/wiki/Polygon#offset)
+- [`Rotate`](https://github.com/khanhas/MagickMeter/wiki/Polygon#rotate)
+- [`StrokeAlign`](https://github.com/khanhas/MagickMeter/wiki/Polygon#strokealign)
+- [`StrokeColor`](https://github.com/khanhas/MagickMeter/wiki/Polygon#strokecolor)
+- [`StrokeWidth`](https://github.com/khanhas/MagickMeter/wiki/Polygon#strokewidth)
 
 ## `AntiAlias`
 _Default:_ 1
