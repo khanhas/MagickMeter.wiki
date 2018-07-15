@@ -11,6 +11,21 @@ MyPath = 100,100 | LineTo 500,0 | ClosePath 1
 ```
 
 # Modifiers:
+- [`AntiAlias`](https://github.com/khanhas/MagickMeter/wiki/Path#AntiAlias)
+- [`Canvas`](https://github.com/khanhas/MagickMeter/wiki/Path#Canvas)
+- [`Color`](https://github.com/khanhas/MagickMeter/wiki/Path#Color)
+- [`Offset`](https://github.com/khanhas/MagickMeter/wiki/Path#Offset)
+- [`Rotate`](https://github.com/khanhas/MagickMeter/wiki/Path#Rotate)
+- [`StrokeAlign`](https://github.com/khanhas/MagickMeter/wiki/Path#StrokeAlign)
+- [`StrokeColor`](https://github.com/khanhas/MagickMeter/wiki/Path#StrokeColor)
+- [`StrokeWidth`](https://github.com/khanhas/MagickMeter/wiki/Path#StrokeWidth)
+
+## `AntiAlias` *Default:* 1
+_Parameter:_ 
+>AntiAlias **IsAntiAlias**  
+
+Set `IsAntiAlias` to 0 to turn off border smoothing.
+
 ## `Canvas`
 _Parameter:_  
 >Canvas **Width**, **Height**  
@@ -22,6 +37,12 @@ Define path region. Any pixel exceeds this region is cutoff.
 ```ini
 Image = Path CustomPath | Canvas 800,1000
 ```  
+
+## `Color` *Default:* 0,0,0,0
+_Parameter:_  
+>Color **ColorValue**  
+
+Fill shape color. Check out [Color formats](https://github.com/khanhas/MagickMeter/wiki#color-formats). 
 
 ## `Offset` *Default:* 0,0
 _Parameter:_  
@@ -35,24 +56,6 @@ _Parameter:_
 
 Rotate coordinate.
  
-## `Color` *Default:* 0,0,0,0
-_Parameter:_  
->Color **ColorValue**  
-
-Fill shape color. Check out [Color formats](https://github.com/khanhas/MagickMeter/wiki#color-formats). 
-
-## `StrokeWidth` *Default:* 2
-_Parameter:_  
->StrokeWidth **Width**  
-
-Define stroke width.  
-
-## `StrokeColor` *Default:* 0,0,0
-_Parameter:_  
->StrokeColor **ColorValue**  
-
-Define stroke color. Check out [Color formats](https://github.com/khanhas/MagickMeter/wiki#color-formats). 
-
 ## `StrokeAlign` *Default:* Center
 _Parameter:_  
 >StrokeAlign **AlignType**  
@@ -62,11 +65,17 @@ Change Stroke alignment. Valid **AlignType** values:
 - `Outside`
 - `Inside`
 
-## `AntiAlias` *Default:* 1
-_Parameter:_ 
->AntiAlias **IsAntiAlias**  
+## `StrokeColor` *Default:* 0,0,0
+_Parameter:_  
+>StrokeColor **ColorValue**  
 
-Set `IsAntiAlias` to 0 to turn off border smoothing.
+Define stroke color. Check out [Color formats](https://github.com/khanhas/MagickMeter/wiki#color-formats). 
+
+## `StrokeWidth` *Default:* 2
+_Parameter:_  
+>StrokeWidth **Width**  
+
+Define stroke width.  
 
 # Path definition
 ## _Parameters:_ 
