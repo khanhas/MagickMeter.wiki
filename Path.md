@@ -11,14 +11,14 @@ MyPath = 100,100 | LineTo 500,0 | ClosePath 1
 ```
 
 # Modifiers:
-- [`AntiAlias`](https://github.com/khanhas/MagickMeter/wiki/Path#AntiAlias)
-- [`Canvas`](https://github.com/khanhas/MagickMeter/wiki/Path#Canvas)
-- [`Color`](https://github.com/khanhas/MagickMeter/wiki/Path#Color)
-- [`Offset`](https://github.com/khanhas/MagickMeter/wiki/Path#Offset)
-- [`Rotate`](https://github.com/khanhas/MagickMeter/wiki/Path#Rotate)
-- [`StrokeAlign`](https://github.com/khanhas/MagickMeter/wiki/Path#StrokeAlign)
-- [`StrokeColor`](https://github.com/khanhas/MagickMeter/wiki/Path#StrokeColor)
-- [`StrokeWidth`](https://github.com/khanhas/MagickMeter/wiki/Path#StrokeWidth)
+- [`AntiAlias`](https://github.com/khanhas/MagickMeter/wiki/Path#antialias)
+- [`Canvas`](https://github.com/khanhas/MagickMeter/wiki/Path#canvas)
+- [`Color`](https://github.com/khanhas/MagickMeter/wiki/Path#color)
+- [`Offset`](https://github.com/khanhas/MagickMeter/wiki/Path#offset)
+- [`Rotate`](https://github.com/khanhas/MagickMeter/wiki/Path#rotate)
+- [`StrokeAlign`](https://github.com/khanhas/MagickMeter/wiki/Path#strokealign)
+- [`StrokeColor`](https://github.com/khanhas/MagickMeter/wiki/Path#strokecolor)
+- [`StrokeWidth`](https://github.com/khanhas/MagickMeter/wiki/Path#strokewidth)
 
 ## `AntiAlias` *Default:* 1
 _Parameter:_ 
