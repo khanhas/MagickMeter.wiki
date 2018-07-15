@@ -252,8 +252,8 @@ Eg: `Weight 600`
 Text inter-word spacing.  
 Example:
 ```ini
-Image = Text The Sind sparrow is a passerine bird of the sparrow family Passeridae | Face Bahnschrift | Size 40
-Image2 = Text The Sind sparrow is a passerine bird of the sparrow family Passeridae | WordSpacing 20 | Face Bahnschrift | Size 40  | Offset 0,100
-Image3 = Text The Sind sparrow is a passerine bird of the sparrow family Passeridae | WordSpacing -20 | Face Bahnschrift | Size 40 | Offset 0,200
+Image = Text The Beagle is a breed of small hound that is similar in appearance | Face Bahnschrift | Size 40
+Image2 = Text The Beagle is a breed of small hound that is similar in appearance | WordSpacing 20 | Face Bahnschrift | Size 40  | Offset 0,100
+Image3 = Text The Beagle is a breed of small hound that is similar in appearance | WordSpacing -20 | Face Bahnschrift | Size 40 | Offset 0,200
 ```
 ![WordspacingDemo](https://i.imgur.com/UtQZo1x.png)
