@@ -12,7 +12,7 @@ Image = Text I am A String
 - [`Align`](https://github.com/khanhas/MagickMeter/wiki/Text#align)
 - [`AntiAlias`](https://github.com/khanhas/MagickMeter/wiki/Text#antialias)
 - [`BackgroundColor`](https://github.com/khanhas/MagickMeter/wiki/Text#backgroundcolor)
-- [`Canvas`](https://github.com/khanhas/MagickMeter/wiki/Text#) canvas 
+- [`Canvas`](https://github.com/khanhas/MagickMeter/wiki/Text#canvas)
 - [`Case`](https://github.com/khanhas/MagickMeter/wiki/Text#case)
 - [`ClipStringH`](https://github.com/khanhas/MagickMeter/wiki/Text#clipstringh)
 - [`ClipStringLine`](https://github.com/khanhas/MagickMeter/wiki/Text#clipstringline)
