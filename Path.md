@@ -93,10 +93,10 @@ Followed a pipe `|` character, and at least one, up to unlimited, of the followi
 
 Segment types:
 
-- [`LineTo`](https://github.com/khanhas/MagickMeter/wiki/Path#LineTo)
-- [`ArcTo`](https://github.com/khanhas/MagickMeter/wiki/Path#ArcTo)
-- [`CurveTo`](https://github.com/khanhas/MagickMeter/wiki/Path#CurveTo)
-- [`SmoothCurveTo`](https://github.com/khanhas/MagickMeter/wiki/Path#SmoothCurveTo)
+- [`LineTo`](https://github.com/khanhas/MagickMeter/wiki/Path#lineto)
+- [`ArcTo`](https://github.com/khanhas/MagickMeter/wiki/Path#arcto)
+- [`CurveTo`](https://github.com/khanhas/MagickMeter/wiki/Path#curveto)
+- [`SmoothCurveTo`](https://github.com/khanhas/MagickMeter/wiki/Path#smoothcurveto)
 
 ## `LineTo`
 An line between two points.  
