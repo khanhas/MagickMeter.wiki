@@ -69,9 +69,9 @@ Blur image with specified blur factor.
 *Parameters:*
 > Colorize **Alpha**;**ColorValue** 
 
-Colorize image with pen color, using specified percent alpha.
-`Alpha` goes from 0 (not visible) to 100 (entire image is filled)
-Eg:
+Colorize image with pen color, using specified percent alpha.  
+`Alpha` goes from 0 (not visible) to 100 (entire image is filled)  
+Eg:  
 `Image = File D:\albumCover.png | Colorize 50;FF0000`
 
 ## `Crop` 
@@ -99,15 +99,15 @@ Reduce speckle noise.
 Minimize noise.
 
 ## `Equalize` 
-*No parameter* 
+*No parameter*  
 Histogram equalization.
 
 ## `Flip` 
-*No parameter* 
+*No parameter*  
 Reflect each scanline in the vertical direction.
 
 ## `Flop` 
-*No parameter* 
+*No parameter*  
 Reflect each scanline in the horizontal direction.
 
 ## `GaussianBlur` 
@@ -135,7 +135,7 @@ Converts the colors in the image to gray. Valid `PixelIntensityMethod` value:
 
 ## `Ignore`
 *Parameter:*
->Ignore **IsIgnore**  
+> Ignore **IsIgnore**  
 
 Set `IsIgnore` to 1 to leave out image from final composition. Useful for images that are used as sample.  
 If you set `Ignore 1` before and want to revert back, please set `Ignore 0`. Remove it completely will not take its `Ignore` attribute away.  
@@ -230,7 +230,7 @@ Oilpaint image (image looks like oil painting).
 > Opacity **AlphaValue**
 
 Set or attenuate the alpha channel in the image. If the image pixels are opaque then they are set to the specified alpha value, otherwise they are blended with the supplied alpha value.  
-The value of **AlphaValue** ranges from 0 (completely opaque) to 100.
+**AlphaValue** ranges from 0 (completely opaque) to 100.
 
 ## `Perspective` 
 *Parameters:*
@@ -281,6 +281,8 @@ Resize image by using pixel sampling algorithm.
 
 ## `Scale` 
 *Parameter:*
+> Scale **Width**, **Height**, Flag  
+  
 > Scale **Percent%**
 
 Resize image by using simple ratio algorithm.  
