@@ -85,6 +85,12 @@ Define stroke width.
 Followed a pipe `|` character, and at least one, up to unlimited, of the following segment types, separated by a pipe `|` character.  
 
 Segment types:
+
+- [`LineTo`](https://github.com/khanhas/MagickMeter/wiki/Path#LineTo)
+- [`ArcTo`](https://github.com/khanhas/MagickMeter/wiki/Path#ArcTo)
+- [`CurveTo`](https://github.com/khanhas/MagickMeter/wiki/Path#CurveTo)
+- [`SmoothCurveTo`](https://github.com/khanhas/MagickMeter/wiki/Path#SmoothCurveTo)
+
 ## `LineTo`
 An line between two points.  
 _Parameters:_  
