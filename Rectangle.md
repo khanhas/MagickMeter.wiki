@@ -73,7 +73,7 @@ _Parameter:_
 Define stroke color. Check out [Color formats](https://github.com/khanhas/MagickMeter/wiki#color-formats). 
 
 ## `StrokeWidth`
-_Default:_ 0
+_Default:_ 0  
 _Parameter:_  
 >StrokeWidth **Width**  
 
