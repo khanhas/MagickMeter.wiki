@@ -20,7 +20,8 @@ MyPath = 100,100 | LineTo 500,0 | ClosePath 1
 - [`StrokeColor`](https://github.com/khanhas/MagickMeter/wiki/Path#strokecolor)
 - [`StrokeWidth`](https://github.com/khanhas/MagickMeter/wiki/Path#strokewidth)
 
-## `AntiAlias` *Default:* 1
+## `AntiAlias` 
+_Default:_ 1  
 _Parameter:_ 
 >AntiAlias **IsAntiAlias**  
 
@@ -38,25 +39,29 @@ Define path region. Any pixel exceeds this region is cutoff.
 Image = Path CustomPath | Canvas 800,1000
 ```  
 
-## `Color` *Default:* 0,0,0,0
+## `Color`
+_Default:_ 0,0,0,0  
 _Parameter:_  
 >Color **ColorValue**  
 
 Fill shape color. Check out [Color formats](https://github.com/khanhas/MagickMeter/wiki#color-formats). 
 
-## `Offset` *Default:* 0,0
+## `Offset`
+_Default:_ 0,0  
 _Parameter:_  
 >Offset **X**, **Y**  
 
 Change origin coordinate.
 
-## `Rotate` *Default:* 0
+## `Rotate` 
+_Default:_ 0  
 _Parameter:_  
 >Rotate **Degree**  
 
 Rotate coordinate.
  
-## `StrokeAlign` *Default:* Center
+## `StrokeAlign`
+_Default:_ Center  
 _Parameter:_  
 >StrokeAlign **AlignType**  
 
@@ -65,13 +70,15 @@ Change Stroke alignment. Valid **AlignType** values:
 - `Outside`
 - `Inside`
 
-## `StrokeColor` *Default:* 0,0,0
+## `StrokeColor`
+_Default:_ 0,0,0  
 _Parameter:_  
 >StrokeColor **ColorValue**  
 
 Define stroke color. Check out [Color formats](https://github.com/khanhas/MagickMeter/wiki#color-formats). 
 
-## `StrokeWidth` *Default:* 2
+## `StrokeWidth`
+_Default:_ 2  
 _Parameter:_  
 >StrokeWidth **Width**  
 
