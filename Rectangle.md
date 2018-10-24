@@ -1,10 +1,25 @@
 ## _Parameters:_ 
-> Rectangle **X**, **Y**, **Width**, **Height**, CornerRadiusX, CornerRadiusY   
+> Rectangle **X**, **Y**, **Width**, **Height**, CornerRadiusX, CornerRadiusY
+
+### Custom round corners:  
+> Rectangle **X**, **Y**, **Width**, **Height**; Corner1, Corner2, Corner3, Corner4
+
+4 corners have same **Corner1** radius:  
+> Rectangle **X**, **Y**, **Width**, **Height**; Corner1
+
+Top left and Right bottom corners have **Corner1** radius, Top Right and Bottom Left corners have **Corner2** radius:  
+> Rectangle **X**, **Y**, **Width**, **Height**; Corner1, Corner2
+
+Top Left has **Corner1** radius, Top Right and Bottom Left have **Corner2** radius, Bottom Right has **Corner3** radius:  
+> Rectangle **X**, **Y**, **Width**, **Height**; Corner1, Corner2, Corner3
 
 (**bold** = required)
+
+Examples:
 ```ini
 Image = Rectangle 300,400,-200,200 | Color hsl(300,30,50)
 Image2 = Rectangle 10,10,600,200,20 | StrokeWidth 5 | StrokeColor FF5050
+Image3 = Rectangle 10,420,600,200; 20,60,40,50
 ```
 
 # Modifiers:
