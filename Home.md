@@ -64,14 +64,6 @@ ExportTo = D:\loliStash\animeNeko.jpg
 
 ## All [Effects](https://github.com/khanhas/MagickMeter/wiki/Effects) modifiers can be used in any image type.
 
-## `Move`
-_Default:_ 0,0  
-_Parameters:_
-> Move **OffsetX**,**OffsetY**
-
-Move canvas to new position. Useful for some effects that need more space in the top left corner.
-If you're working on shape or text with rotation or stroke, use their `Offset` modifiers instead.
-
 # Color formats:  
 Normal Rainmeter colors in hex format `RRGGBBAA` and decimal format `R,G,B,A` are compatible.  
 HSL is also supported, use it with this format `hsl(HueDegree, Saturation, Lightness, Alpha)`.  
