@@ -1,42 +1,47 @@
 Add special effects like blur, flip, implode,... to image.
 
-- [`AdaptiveBlur`](https://github.com/khanhas/MagickMeter/wiki/Effects#adaptiveblur)
-- [`AdaptiveResize`](https://github.com/khanhas/MagickMeter/wiki/Effects#adaptiveresize)
-- [`Blur`](https://github.com/khanhas/MagickMeter/wiki/Effects#blur)
-- [`Colorize`](https://github.com/khanhas/MagickMeter/wiki/Effects#colorize)
-- [`Crop`](https://github.com/khanhas/MagickMeter/wiki/Effects#crop)
-- [`Despeckle`](https://github.com/khanhas/MagickMeter/wiki/Effects#despeckle)
-- [`Enhance`](https://github.com/khanhas/MagickMeter/wiki/Effects#enhance)
-- [`Equalize`](https://github.com/khanhas/MagickMeter/wiki/Effects#equalize)
-- [`Flip`](https://github.com/khanhas/MagickMeter/wiki/Effects#flip)
-- [`Flop`](https://github.com/khanhas/MagickMeter/wiki/Effects#flop)
-- [`GaussianBlur`](https://github.com/khanhas/MagickMeter/wiki/Effects#gaussianblur)
-- [`GrayScale`](https://github.com/khanhas/MagickMeter/wiki/Effects#grayscale)
-- [`Ignore`](https://github.com/khanhas/MagickMeter/wiki/Effects#ignore)
-- [`Implode`](https://github.com/khanhas/MagickMeter/wiki/Effects#implode)
-- [`InnerShadow`](https://github.com/khanhas/MagickMeter/wiki/Effects#innershadow)
-- [`Magnify`](https://github.com/khanhas/MagickMeter/wiki/Effects#magnify)
-- [`MedianFilter`](https://github.com/khanhas/MagickMeter/wiki/Effects#medianfilter)
-- [`Minify`](https://github.com/khanhas/MagickMeter/wiki/Effects#minify)
-- [`Modulate`](https://github.com/khanhas/MagickMeter/wiki/Effects#modulate)
-- [`MotionBlur`](https://github.com/khanhas/MagickMeter/wiki/Effects#motionblur)
-- [`Negate`](https://github.com/khanhas/MagickMeter/wiki/Effects#negate)
-- [`Noise`](https://github.com/khanhas/MagickMeter/wiki/Effects#noise)
-- [`OilPaint`](https://github.com/khanhas/MagickMeter/wiki/Effects#oilpaint)
-- [`Opactiy`](https://github.com/khanhas/MagickMeter/wiki/Effects#opactiy)
-- [`Perspective`](https://github.com/khanhas/MagickMeter/wiki/Effects#perspective)
-- [`Resample`](https://github.com/khanhas/MagickMeter/wiki/Effects#resample)
-- [`Resize`](https://github.com/khanhas/MagickMeter/wiki/Effects#resize)
-- [`RotationalBlur`](https://github.com/khanhas/MagickMeter/wiki/Effects#rotationalblur)
-- [`Sample`](https://github.com/khanhas/MagickMeter/wiki/Effects#sample)
-- [`Scale`](https://github.com/khanhas/MagickMeter/wiki/Effects#scale)
-- [`Shade`](https://github.com/khanhas/MagickMeter/wiki/Effects#shade)
-- [`Shadow`](https://github.com/khanhas/MagickMeter/wiki/Effects#shadow)
-- [`Shear`](https://github.com/khanhas/MagickMeter/wiki/Effects#shear)
-- [`Spread`](https://github.com/khanhas/MagickMeter/wiki/Effects#spread)
-- [`Swirl`](https://github.com/khanhas/MagickMeter/wiki/Effects#swirl)
-- [`Transpose`](https://github.com/khanhas/MagickMeter/wiki/Effects#transpose)
-- [`Transverse`](https://github.com/khanhas/MagickMeter/wiki/Effects#transverse)
+- [`AdaptiveBlur`](#adaptiveblur)
+- [`AdaptiveResize`](#adaptiveresize)
+- [`BlueShift`](#blueshift)
+- [`Blur`](#blur)
+- [`Colorize`](#colorize)
+- [`Crop`](#crop)
+- [`Despeckle`](#despeckle)
+- [`Enhance`](#enhance)
+- [`Equalize`](#equalize)
+- [`Flip`](#flip)
+- [`Flop`](#flop)
+- [`GaussianBlur`](#gaussianblur)
+- [`GrayScale`](#grayscale)
+- [`Ignore`](#ignore)
+- [`ImageRotate`](#imagerotate)
+- [`Implode`](#implode)
+- [`InnerShadow`](#innershadow)
+- [`Magnify`](#magnify)
+- [`MedianFilter`](#medianfilter)
+- [`Minify`](#minify)
+- [`Modulate`](#modulate)
+- [`Monochrome`](#monochrome)
+- [`MotionBlur`](#motionblur)
+- [`Negate`](#negate)
+- [`Noise`](#noise)
+- [`OilPaint`](#oilpaint)
+- [`Opactiy`](#opactiy)
+- [`Perspective`](#perspective)
+- [`Resample`](#resample)
+- [`Resize`](#resize)
+- [`RotationalBlur`](#rotationalblur)
+- [`Sample`](#sample)
+- [`Scale`](#scale)
+- [`SetFilter`](#setfilter)
+- [`Shade`](#shade)
+- [`Shadow`](#shadow)
+- [`Shear`](#shear)
+- [`Spread`](#spread)
+- [`Swirl`](#swirl)
+- [`Transpose`](#transpose)
+- [`Transverse`](#transverse)
+- [`Vignette`](#vignette)
 
 ## `AdaptiveBlur` 
 *Parameters:*
@@ -57,6 +62,12 @@ This is shortcut function for a fast interpolative resize using mesh interpolati
 - `2` - Fill Area.
 - `3` - Only Shrink Larger Images.
 - `4` - Only Enlarge Smaller Images.
+
+## `BlueShift`
+*Parameters:*
+> BlueShift **Factor**
+
+Simulate a scene at nighttime in the moonlight.
 
 ## `Blur` 
 *Parameters:*
@@ -142,6 +153,12 @@ Set `IsIgnore` to 1 to leave out image from final composition. Useful for images
 If you set `Ignore 1` before and want to revert back, please set `Ignore 0`. Remove it completely will not take its `Ignore` attribute away.  
 Combined Images always be skipped in final composition, set `Ignore 0` does not change that. Use `Clone` image type instead.
 
+## `ImageRotate`
+*Parameter:*
+> ImageRotate **Degree**
+
+Rotate image clockwise by specified number of degrees. Specify a negative number for degrees to rotate counter-clockwise.
+
 ## `Implode` 
 *Parameter:*
 > Implode **Factor** 
@@ -188,6 +205,11 @@ Modulate percent hue, saturation, and brightness of an image.
 ```ini
 Image = File Screenshot | Modulate 100,20,100
 ```
+
+## `Monochrome`
+*No parameter*
+
+Transform image to black and white
 
 ## `MotionBlur` 
 *Parameters:*
@@ -298,6 +320,45 @@ You can either specify in 2 parameters `Width` and `Height` or 1 parameter `Perc
 `Scale 1920,300`  
 `Scale 10% | Scale 1000%`  
 
+## `SetFilter`
+*Parameter:*
+> SetFilter **Type**
+
+Filter to use when resizing image.
+
+Valid `Type` options:
+- `Point`
+- `Box`
+- `Triangle`
+- `Hermite`
+- `Hann`
+- `Hamming`
+- `Blackman`
+- `Gaussian`
+- `Quadratic`
+- `Cubic`
+- `Catrom`
+- `Mitchell`
+- `Jinc`
+- `Sinc`
+- `SincFast`
+- `Kaiser`
+- `Welch`
+- `Parzen`
+- `Bohman`
+- `Bartlett`
+- `Lagrange`
+- `Lanczos`
+- `LanczosSharp`
+- `Lanczos2`
+- `Lanczos2Sharp`
+- `Robidoux`
+- `RobidouxSharp`
+- `Cosine`
+- `Spline`
+- `LanczosRadius`
+- `CubicSpline`
+
 ## `Shade` 
 *Parameters:*
 > Shade **Azimuth**, **Elevation**, ColorShading
@@ -344,3 +405,10 @@ Creates a horizontal mirror image by reflecting the pixels around the central y-
 ## `Transverse` 
 *No parameter*  
 Creates a vertical mirror image by reflecting the pixels around the central x-axis while rotating them by 270 degrees.
+
+## `Vignette`
+*Parameters:*
+> Vignette **Radius**, **Sigma**, X, Y ; ColorValue
+
+Softens the edges of the image in vignette style.  
+Default `ColorValue` is `0,0,0`.
