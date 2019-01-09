@@ -23,6 +23,7 @@ Add special effects like blur, flip, implode,... to image.
 - [`Modulate`](#modulate)
 - [`Monochrome`](#monochrome)
 - [`MotionBlur`](#motionblur)
+- [`Move`](#move)
 - [`Negate`](#negate)
 - [`Noise`](#noise)
 - [`OilPaint`](#oilpaint)
@@ -219,6 +220,13 @@ Motion blur image with specified blur factor
 `Radius` parameter specifies the radius of the Gaussian, in pixels, not counting the center pixel.  
 `Sigma` parameter specifies the standard deviation of the Laplacian, in pixels.  
 `Angle` (in degree) parameter specifies the angle the object appears to be comming from (zero degrees is from the right).  
+
+## `Move`
+*Parameters:*
+> Move **OffsetX**,**OffsetY**
+
+Move canvas to new position. Useful for some effects that need some space in the top left corner.
+If you're working on shape or text with rotation or stroke, use their `Offset` modifiers instead.
 
 ## `Negate` 
 *Parameter:*
