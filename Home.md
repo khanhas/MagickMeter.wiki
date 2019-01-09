@@ -65,16 +65,24 @@ ExportTo = D:\loliStash\animeNeko.jpg
 ## All [Effects](https://github.com/khanhas/MagickMeter/wiki/Effects) modifiers can be used in any image type.
 
 # Color formats:  
-Normal Rainmeter colors in hex format `RRGGBBAA` and decimal format `R,G,B,A` are compatible.  
-HSL is also supported, use it with this format `hsl(HueDegree, Saturation, Lightness, Alpha)`.  
-`HueDegree` can be set from 0 to 360. `Saturation`, `Lightness` and `Alpha` goes from 0 to 100. Eg:  
+- Hex format: `RRGGBBAA`  
+Eg: `FF00E4`, `6C3EF0F0` 
 
+- Decimal format: `RRR,GGG,BBB,AAA`  
+Eg: `124,24,60`, `35,204,34,50`, `255,0,0,50`
+
+- `hsl(HueDegree, Saturation, Lightness, Alpha)`  
+`HueDegree`: 0 to 360.  
+`Saturation`, `Lightness` and `Alpha`: 0 to 100.  
+Eg:
 ```ini
 Image = Rectangle 0,0,300,400 | Color hsl(40,66,20) | StrokeColor hsl(60,33,11)
 Image2 = File D:\example.png | Shadow 100,20,20,30 ; hsl(320,45,87)
 ```
 
 # Internal variables:
+Used in types and effects modifier.
+
 *Format:*
 > {Image*N*:VariableName}  
 
@@ -82,7 +90,7 @@ Range of *N* depends on where internal variable is used, it has to be equal or s
 Although internal variables of one image can be used on itself modifier, they're only available after all type's particular modifiers are applied first (raw image object). Then you can use them in general modifiers.  
 If you accidentally use them on type's modifiers, they will just return `0`.  
   
-Effect modifiers will **not** change position, size and colors. But bounding box and colors of **Clone** and **Combine** always be recalculated after their definition, so you can take advantage of this to update internal variables value of effect added image.
+Effect modifiers will **not** change position (except `Move`), size and colors. But bounding box and colors of **Clone** and **Combine** always be recalculated after their definition, so you can take advantage of this to update internal variables value of effect added image.
 
 Valid `VariableName`:
 * `X`: Returns X position of raw image object's top left corner.
@@ -91,14 +99,25 @@ Valid `VariableName`:
 * `H`: Returns height of raw image object.
 
  
-* `ColorBG`: Darkest color
+* `ColorBG`: Darkest color in
 * `Color1`: Interesting color 1
 * `Color2`: Interesting color 2
 * `Color3`: Interesting color 3
 * `ColorFG`: Lightest color
 
+All are returned in  in decimal format.
+
 **Notes**: `Color1`, `Color2`, `Color3` are interesting colors that might are image's dominant colors or just different shades of `ColorBG` and `ColorFG`.
   
+Example:
+```ini
+[MM]
+Measure = Plugin
+Plugin = MagickMeter
+Image = File Screenshot | Resize 300,300,1 | Move 20,40
+Image2 = Rectangle {Image:X}, {Image:Y}, 300, 300 | Color {Image:Color2},40
+```
+
 # Bangs
 
 ## !CommandMeasure MeasureName Update
