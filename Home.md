@@ -97,7 +97,7 @@ Valid `VariableName`:
 * `Y`: Returns Y position of raw image object's top left corner.
 * `W`: Returns width of raw image object.
 * `H`: Returns height of raw image object.
-
+ 
  
 * `ColorBG`: Darkest color in
 * `Color1`: Interesting color 1
@@ -105,7 +105,7 @@ Valid `VariableName`:
 * `Color3`: Interesting color 3
 * `ColorFG`: Lightest color
 
-All are returned in  in decimal format.
+All colors are returned in decimal format.
 
 **Notes**: `Color1`, `Color2`, `Color3` are interesting colors that might are image's dominant colors or just different shades of `ColorBG` and `ColorFG`.
   
