@@ -87,8 +87,7 @@ Used in types and effects modifier.
 > {Image*N*:VariableName}  
 
 Range of *N* depends on where internal variable is used, it has to be equal or smaller than current image index.  
-Although internal variables of one image can be used on itself modifier, they're only available after all type's particular modifiers are applied first (raw image object). Then you can use them in general modifiers.  
-If you accidentally use them on type's modifiers, they will just return `0`.  
+Although internal variables of one image can be used on itself modifier, they're only available after all type's particular modifiers are applied first (raw image object). Then you can use them in general modifiers (Effects). If you accidentally use them on itself type's modifiers, they will just return `0`.  
   
 Effect modifiers will **not** change position (except `Move`), size and colors. But bounding box and colors of **Clone** and **Combine** always be recalculated after their definition, so you can take advantage of this to update internal variables value of effect added image.
 
