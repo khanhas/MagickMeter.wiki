@@ -50,6 +50,15 @@ _Parameter:_
 Specify a bang or chain of bangs to be executed after rendering process is finished. Any sort of Rainmeter variables's  value used in this option is re-read at the moment it is executed, so you do not need to set `DynamicVariables = 1` for MagickMeter plugin measure.  
 **Note:** Do not use `!Refresh` current config or it will cause infinite refreshing loop and kill your machine CPU.
 
+## `ExportTo`
+Define additional place to write final image. You can use any supported [writable format](https://www.imagemagick.org/script/formats.php) (PNG, JPG, GIF,...).
+Example:
+```ini
+[Magickmeter]
+...
+ExportTo = D:\loliStash\animeNeko.jpg
+```
+
 # General modifiers:  
 **Particular modifiers of each type are applied first, then general modifiers are applied later, no matter where they stand in modifiers list.**
 
